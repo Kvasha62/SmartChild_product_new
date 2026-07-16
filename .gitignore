@@ -1,0 +1,33 @@
+# Virtual environments
+.venv/
+venv/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Django
+backend/media/
+backend/staticfiles/
+*.sqlite3
+
+# IDE
+.idea/
+.vscode/
+
+# Archives
+*.zip
+*.7z
+*.rar
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
