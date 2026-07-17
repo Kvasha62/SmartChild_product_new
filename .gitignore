@@ -10,6 +10,8 @@ venv/
 # Python
 __pycache__/
 *.py[cod]
+*.pyc
+*$py.class
 
 # Django
 backend/media/

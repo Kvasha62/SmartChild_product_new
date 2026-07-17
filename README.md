@@ -1,5 +1,7 @@
 # SmartChild Product
 
+![CI](https://github.com/Kvasha62/smartchild-product/actions/workflows/django.yml/badge.svg)
+
 Educational platform for teaching children programming.
 
 ## Stack
