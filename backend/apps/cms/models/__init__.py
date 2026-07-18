@@ -1,5 +1,5 @@
 # from .article import Article
-from .category import Category
+from .article_category import Category
 
 # from .page import Page
 from .tag import Tag
